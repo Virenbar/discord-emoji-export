@@ -27,7 +27,7 @@
     "@types/node": "^25.9.8",
     "discord-api-types": "^0.38.56",
     "eslint": "^10.11.0",
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.7.1",
     "sass": "^1.105.1",
     "sass-loader": "^17.0.1",
     "typescript": "^6.0.3",
