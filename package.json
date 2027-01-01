@@ -14,7 +14,7 @@
   },
   "dependencies": {
     "@lottiefiles/lottie-player": "^2.0.12",
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "file-saver": "^2.0.5",
     "jszip": "^3.10.2",
     "lodash-es": "^4.18.1"
@@ -24,15 +24,15 @@
     "@types/bootstrap": "^5.2.11",
     "@types/file-saver": "^2.0.7",
     "@types/lodash-es": "^4.17.12",
-    "@types/node": "^25.9.8",
-    "discord-api-types": "^0.38.56",
-    "eslint": "^10.11.0",
+    "@types/node": "^25.9.13",
+    "discord-api-types": "^0.38.65",
+    "eslint": "^10.17.0",
     "nuxt": "^4.5.2",
-    "sass": "^1.105.1",
-    "sass-loader": "^17.0.1",
+    "sass": "^1.109.0",
+    "sass-loader": "^17.2.0",
     "typescript": "^6.0.3",
-    "vue": "^3.5.43",
-    "vue-router": "^5.3.1"
+    "vue": "^3.5.49",
+    "vue-router": "^5.7.7"
   },
   "type": "module",
   "private": true,
